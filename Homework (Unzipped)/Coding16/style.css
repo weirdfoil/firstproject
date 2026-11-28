@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/*----------------------------------------------------------------*/
+body {
+  color: white;
+  display: grid;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  grid-template-columns: 70px repeat(7, 1fr);
+  grid-template-rows: repeat(8, 45px);
+}
+body header {
+  color: black;
+  background-color: #EAF207;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.3rem;
+  grid-column: 1/2;
+  grid-row: 1/9;
+}
+body header span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+body section {
+  background-color: #000000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-left: 25px;
+  font-size: 0.9rem;
+}
+body section section span {
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-top: 4px;
+}
+body {
+  /*----------------------------------------------------------------*/
+}
+body .thing1 {
+  grid-column: 2/4;
+  grid-row: 1/4;
+}
+body .thing2 {
+  grid-column: 4/5;
+  grid-row: 1/4;
+}
+body .thing3 {
+  grid-column: 2/4;
+  grid-row: 4/7;
+}
+body .thing4 {
+  grid-column: 4/5;
+  grid-row: 4/7;
+}
+body {
+  /*----------------------------------------------------------------*/
+}
+body footer.one {
+  background-color: #f8b4c4;
+  color: #e60028;
+  grid-column: 2/3;
+  grid-row: 7/9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: bold;
+}
+body footer.two {
+  background-color: #ffffff;
+  color: #4a2574;
+  grid-column: 3/5;
+  grid-row: 7/9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-bottom: 1px solid #eee;
+}
+body main.hero {
+  grid-column: 5/9;
+  grid-row: 1/9;
+  background: url(https://media.4-paws.org/d/2/5/f/d25ff020556e4b5eae747c55576f3b50886c0b90/cut%20cat%20serhio%2002-1813x1811-720x719.jpg);
+  position: relative;
+  background-size: cover;
+  background-position: center;
+}
+body .badge {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  background-color: #EAF207;
+  color: black;
+  padding: 5px 12px;
+  font-weight: bold;
+  font-size: 0.85rem;
+}
+
+/*----------------------------------------------------------------*/
+button {
+  margin-top: 100px;
+  font-size: 10px;
+}
+button:active {
+  font-style: italic;
+}/*# sourceMappingURL=style.css.map */

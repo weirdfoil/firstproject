@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/*----------------------------------------------------*/
+.gaming-section {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: sans-serif;
+}
+.gaming-section .section-title {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 16px;
+  color: #111;
+}
+
+.gaming-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 260px);
+  grid-template-areas: "console laptop  laptop chair" "console monitor accessories chair";
+  /*----------------------------------------------------*/
+}
+.gaming-grid .card-console {
+  grid-area: console;
+}
+.gaming-grid .card-laptop {
+  grid-area: laptop;
+}
+.gaming-grid .card-monitor {
+  grid-area: monitor;
+}
+.gaming-grid .card-accessories {
+  grid-area: accessories;
+}
+.gaming-grid .card-chair {
+  grid-area: chair;
+}
+.gaming-grid {
+  /*----------------------------------------------------*/
+}
+@media (max-width: 992px) {
+  .gaming-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 240px);
+    grid-template-areas: "console     chair" "laptop      laptop" "monitor     accessories";
+  }
+}
+@media (max-width: 576px) {
+  .gaming-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas: "console" "laptop" "monitor" "accessories" "chair";
+  }
+  .gaming-grid .grid-card {
+    height: 220px;
+  }
+}
+
+.grid-card {
+  position: relative;
+  display: block;
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
+}
+.grid-card img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+.grid-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.15) 45%, transparent 100%);
+}
+.grid-card .card-overlay {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  right: 16px;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  color: #fff;
+}
+.grid-card .card-overlay .title-ka {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.grid-card .card-overlay .title-en {
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  opacity: 0.85;
+}
+.grid-card.card-monitor .title-ka, .grid-card.card-accessories .title-ka {
+  font-size: 0.85rem;
+}
+.grid-card.card-monitor .title-en, .grid-card.card-accessories .title-en {
+  font-size: 0.65rem;
+}
+
+/*----------------------------------------------------*/
+button {
+  margin-top: 100px;
+  font-size: 10px;
+}
+button:active {
+  font-style: italic;
+}/*# sourceMappingURL=second.css.map */

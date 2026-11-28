@@ -1,0 +1,54 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(215, 215, 215);
+}
+
+/*-------------------*/
+
+h2{
+    text-align: center;
+    text-overflow: ellipsis;
+    background-color: white;
+}
+
+i{
+    background-color: rgb(255, 187, 0);
+    color: rgb(255, 187, 0);
+    padding-left: 130px;
+    padding-right: 100px;
+}
+
+/*-------------------*/
+
+form{
+    text-align: center;
+    background-color: white;
+    box-shadow: 3px black;
+    margin: 40px 500px;
+}
+
+input{
+    background-color: white;
+    border: 1px solid;
+}
+
+.big{
+    padding-left: 85px;
+    padding-right: 85px;
+}
+
+select{
+    padding-left: 70px;
+    padding-right: 70px;
+}
+
+.button{
+    background-color: rgb(255, 187, 0);
+    font-size: large;
+    border: none;
+    color: white;
+    padding-left: 90px;
+    padding-right: 90px;
+}
+
+/*-------------------*/

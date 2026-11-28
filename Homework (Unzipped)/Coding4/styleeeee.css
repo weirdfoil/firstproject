@@ -1,0 +1,25 @@
+*{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+h2{
+    background-color: rgb(218, 198, 255);
+    border: 3px black solid;
+    color: rgb(0, 0, 3);
+}
+
+form{
+    background-color: rgb(179, 152, 240);
+    color: rgb(36, 26, 43);
+}
+
+input{
+    border-style: outset;
+}
+
+.button{
+    cursor: help;
+    margin: 20px;
+    font-size: larger;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}

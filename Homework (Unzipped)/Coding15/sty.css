@@ -1,0 +1,178 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+/*------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------*/
+header {
+  background-color: transparent;
+  color: white;
+  padding: 25px 85px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+header .deer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+header .deer h1 {
+  font-size: 28px;
+  letter-spacing: 0.5px;
+  background-color: #393D49;
+  padding: 20px;
+  border-radius: 20px;
+  animation-name: again;
+  animation-duration: 1s;
+  animation-timing-function: ease-in-out;
+}
+header .deer nav {
+  background-color: white;
+  padding: 20px;
+  border-radius: 20px;
+  animation-name: again;
+  animation-duration: 1s;
+  animation-timing-function: ease-in-out;
+}
+header .deer nav ul {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+}
+header .deer nav ul li a {
+  color: #393D49;
+  text-decoration: none;
+  font-size: 16px;
+  background-color: white;
+}
+header .deer nav ul li a:hover {
+  text-decoration: underline;
+}
+header .deer nav ul li .contact {
+  background-color: #FA8901;
+  padding: 15px;
+  padding-left: 50px;
+  padding-right: 50px;
+  border-radius: 20px;
+}
+header .deer nav ul li .contact:hover {
+  background-color: rgb(209.3625498008, 114.7306772908, 0.8374501992);
+  transition: ease-in 0.2s background-color;
+}
+
+.hero {
+  background-color: white;
+  width: 100%;
+  min-height: auto;
+  padding: 120px 24px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero .hero-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+}
+.hero .hero-content {
+  position: absolute;
+  top: 50%;
+  left: 3rem;
+  transform: translateY(-50%);
+  z-index: 2;
+  max-width: 520px;
+  text-align: left;
+}
+.hero .hero-content .stuff h1 {
+  font-size: 88px;
+  font-weight: 400;
+  color: white;
+  line-height: 1.05;
+  margin: 0 0 24px 0;
+}
+.hero .hero-content .buttonies p {
+  font-size: 20px;
+  font-weight: 400;
+  color: white;
+  line-height: 1.4;
+  margin-bottom: 28px;
+}
+.hero .hero-content .buttonies .yeah {
+  display: inline-block;
+  padding: 16px 32px;
+  background-color: #FA8901;
+  color: #393D49;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.hero .hero-content .buttonies .yeah:hover {
+  background-color: rgb(209.3625498008, 114.7306772908, 0.8374501992);
+  text-decoration: underline;
+}
+.hero .Import {
+  width: 100%;
+  z-index: 1;
+}
+.hero .Import img {
+  width: 100%;
+  height: auto;
+  display: block;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 12px;
+  animation-name: again;
+  animation-duration: 1s;
+  animation-timing-function: cubic-bezier(0.03, -0.06, 0.54, 1.06);
+}
+
+.creature {
+  z-index: 3;
+  align-self: center;
+  justify-self: start;
+  margin-top: 80px;
+}
+.creature p {
+  font-size: 24px;
+  font-weight: 400;
+  color: white;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+.creature .yeah {
+  display: inline-block;
+  padding: 16px 32px;
+  background-color: #FA8901;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  border-radius: 20px;
+}
+.creature .yeah:hover {
+  background-color: rgb(209.3625498008, 114.7306772908, 0.8374501992);
+  transition: ease-in 0.2s background-color;
+}
+
+/*------------------------------------------------------------------------------*/
+@keyframes again {
+  from {
+    transform: translateY(200px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+  }
+}/*# sourceMappingURL=sty.css.map */

@@ -1,0 +1,162 @@
+*{ 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+} 
+
+/*-------------------------*/
+
+.top{ 
+    display: flex; 
+    width: 100%;
+    height: 64px;
+    justify-content: space-between; 
+    margin: 20px auto 0 auto;
+    padding: 0 40px; 
+
+    background-color: #C2FC5E;
+    border-radius: 100px;
+    color: #123119;
+
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    right: 0; 
+    z-index: 999; 
+    align-items: center; 
+}
+
+.name{ 
+    font-size: 22px; 
+    font-weight: 800; 
+    letter-spacing: -0.5px;
+    line-height: 1;
+} 
+
+nav ul{ 
+    display: flex; 
+    gap: 32px; 
+    list-style: none; 
+    align-items: center; 
+} 
+
+nav a{ 
+    text-decoration: none; 
+    font-size: 15px; 
+    font-weight: 600;
+    color: #123119;
+} 
+
+nav a:hover{ 
+    transition: color 0.2s ease; 
+    color: #171ad3;
+}
+
+/*-------------------------*/
+
+.title2{
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.hero2{
+  width: 100%;
+  margin: 120px auto 40px auto;
+  padding: 0 20px;
+  color: #000000;
+}
+
+.hero-container2{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 600px;
+  border-radius: 32px;
+  padding: 80px 60px;
+  background-color: #D8EDFF;
+}
+
+.hero-box{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-left: 500px;
+
+  width: 800px;
+  border-radius: 32px;
+  padding: 80px 200px;
+  background-color: #D8EDFF;
+}
+
+/*-------------------------*/
+
+.label{
+    margin-right: 129px;
+}
+
+.input, .message{
+    width: 200px;
+}
+
+.message{
+    height: 100px;
+}
+
+.submit{
+    margin-top: 20px;
+    width: 200px;
+    padding: 10px;
+    background-color: #C2FC5E;
+    border: #000000 solid 1px;
+}
+
+/*-------------------------*/
+
+@media (max-width: 768px){
+    nav ul{
+        display: none;
+    }
+
+    .top{
+        display: flex; 
+        width: 100%;
+        height: 64px;
+        justify-content: space-between; 
+        margin: 20px auto 0 auto;
+        padding: 0 40px;
+    }
+
+    .burger{
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        cursor: pointer;
+    }
+
+    .burger > div{
+        width: 24px;
+        height: 2px;
+        background-color: #123119;
+    }
+
+    .hero-container2{
+        flex-direction: column;
+        gap: 30px;
+        padding: 40px 20px;
+        text-align: center;
+    }
+    
+    .hero-container2{
+        width: 100%;
+        height: 240px;
+    }
+
+    .hero-box{
+        width: 100%;
+        margin: 40px;
+    }
+}
+
+/*-------------------------*/
